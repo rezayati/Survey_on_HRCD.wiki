@@ -1,3 +1,5 @@
+# **Relevant Literature:  **
+
 [1] M. Rezayati, G. Zanni, Y. Zaoshi, D. Scaramuzza, and H. W. van de Venn, “Improving safety in physical human-robot collaboration via deep metric learning,” presented at the 27th IEEE International Conference on Emerging Technologies and Factory Automation EFTA, 2022.
 
 [2] S. G. Graabæk, E. V. Ancker, A. L. Christensen, and A. R. Fugl, “An Experimental Comparison of Anomaly Detection Methods for Collaborative Robot Manipulators,” Jan. 2022, doi: [10.36227/techrxiv.19006643.v1](https://doi.org/10.36227/techrxiv.19006643.v1).
@@ -45,3 +47,13 @@
 [23] D. Popov, A. Klimchik, and N. Mavridis, “Collision detection, localization amp; classification for industrial robots with joint torque sensors,” in 2017 26th IEEE International Symposium on Robot and Human Interactive Communication (RO-MAN), Aug. 2017, pp. 838–843. doi: [10.1109/ROMAN.2017.8172400](https://doi.org/10.1109/ROMAN.2017.8172400).
 
 [24] “A Frequency Domain Approach for Contact Type Distinction in Human–Robot Collaboration | IEEE Journals & Magazine | IEEE Xplore.” https://ieeexplore.ieee.org/document/8245804 (accessed Mar. 10, 2022).
+
+
+# **Available Datasets: **
+[1] S. Graabæk, E. V. Ancker, A. R. Fugl, and A. L. Christensen, “Dataset for: An experimental comparison of anomaly detection methods for collaborative robot manipulators.” Zenodo, Jan. 24, 2022. doi: [10.5281/zenodo.5849300](https://doi.org/10.5281/zenodo.5849300).
+
+[2] Z. Zhang, K. Qian, B. W. Schuller, and D. Wollherr, “An Online Robot Collision Detection and Identification Scheme by Supervised Learning and Bayesian Decision Theory,” IEEE Transactions on Automation Science and Engineering, vol. 18, no. 3, pp. 1144–1156, Jul. 2021, doi: [10.1109/TASE.2020.2997094](https://doi.org/10.1109/TASE.2020.2997094).
+
+[3] M. Rezayati and H. W. van de Venn, “Collision Detection in Physical Human Robot Interaction,” vol. 1, 2020, doi: [10.17632/CTW2256PHB.1](https://doi.org/10.17632/CTW2256PHB.1).
+
+
