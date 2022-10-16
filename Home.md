@@ -1,4 +1,4 @@
-[1] M. Rezayati, G. Zanni, Y. Zaoshi, D. Scaramuzza, and H. W. van de Venn, “Improving safety in physical human-robot collaboration via deep metric learning,” presented at the 27th IEEE International Conference on Emerginf Technologies and Factory Automation EFTA 2022 [to be published], 2022.
+[1] M. Rezayati, G. Zanni, Y. Zaoshi, D. Scaramuzza, and H. W. van de Venn, “Improving safety in physical human-robot collaboration via deep metric learning,” presented at the 27th IEEE International Conference on Emerging Technologies and Factory Automation EFTA, 2022.
 
 [2] S. G. Graabæk, E. V. Ancker, A. L. Christensen, and A. R. Fugl, “An Experimental Comparison of Anomaly Detection Methods for Collaborative Robot Manipulators,” Jan. 2022, doi: [10.36227/techrxiv.19006643.v1](https://doi.org/10.36227/techrxiv.19006643.v1).
 
